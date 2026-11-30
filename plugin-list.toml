@@ -281,6 +281,13 @@ checksum = "87fd347419cf3dd37ce405bd864e442bfd246bead1efa53c764e38c87875169f"
 nu-plugin-dep = "^0.116.1"
 broken = false
 
+[gui]
+name = "nu_plugin_gui"
+version = "0.2.0"
+checksum = "ecbbe4350f9fbfc496657edf590cbf232cd86579e5d2569ddc486909702be583"
+nu-plugin-dep = "^0.117.0"
+broken = true
+
 [handlebars]
 name = "nu_plugin_handlebars"
 version = "0.3.0"
