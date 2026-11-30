@@ -80,9 +80,9 @@ broken = true
 
 [charton]
 name = "nu_plugin_charton"
-version = "0.9.1"
-checksum = "6632b5bfb008c0c133795f099d9699437ccbbcda6d5635fbdc6c1eecbdee873f"
-nu-plugin-dep = "=0.117"
+version = "0.9.2"
+checksum = "0bce348d2a5400c791d6ddb9f4561d24b44649d52c13cfdfe83fd2da8be242c4"
+nu-plugin-dep = "^0.117"
 broken = true
 
 [chipa_touch]
@@ -280,6 +280,13 @@ version = "0.113.1"
 checksum = "7a3bcc2b2a33dfb36ff46ce0edbf3c2a892698d70a800150f400cb9d0e5fafe2"
 nu-plugin-dep = "^0.113.1"
 broken = false
+
+[gui]
+name = "nu_plugin_gui"
+version = "0.2.0"
+checksum = "ecbbe4350f9fbfc496657edf590cbf232cd86579e5d2569ddc486909702be583"
+nu-plugin-dep = "^0.117.0"
+broken = true
 
 [handlebars]
 name = "nu_plugin_handlebars"
