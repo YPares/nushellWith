@@ -101,8 +101,8 @@ broken = true
 
 [cloud]
 name = "nu_plugin_cloud"
-version = "0.2.13+0.117.0"
-checksum = "5e5def18d3ba748577d3aaa448272ca3e2034f3cfd1b837f5329beb8a54de41e"
+version = "0.2.14+0.117.0"
+checksum = "d71aeb897926680a371cff33463383f26517e55087c9a9550e6f1daf4074ca1f"
 nu-plugin-dep = "^0.117.0"
 broken = true
 
