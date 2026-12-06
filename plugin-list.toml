@@ -318,9 +318,9 @@ broken = false
 
 [hmac]
 name = "nu_plugin_hmac"
-version = "0.27.0"
-checksum = "6dd6492514342c630325ae46d59e11c0c34ea21b2e26d7ee5d53676421a97784"
-nu-plugin-dep = "^0.113.0"
+version = "0.28.0"
+checksum = "329a1e70c108a9d0be4cd7b2c1046e59c96306e7aa3df293422034f527afa59f"
+nu-plugin-dep = "^0.117.0"
 broken = true
 
 [id3]
