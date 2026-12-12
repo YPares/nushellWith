@@ -787,8 +787,8 @@ broken = true
 
 [xlsx]
 name = "nu_plugin_xlsx"
-version = "0.3.3+nu-0.117.0"
-checksum = "568acb95df9f8e12677044eeb7573b1174d7b073af1f2828640751ac42de04f0"
+version = "0.3.4+nu-0.117.0"
+checksum = "27d7d3fd9a1b17195dedb38e7564b3a03c6275bb394032276ab97fc5ab2ce140"
 nu-plugin-dep = "=0.117.0"
 broken = true
 
