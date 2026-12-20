@@ -47,11 +47,11 @@
     "nushell-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797564632,
-        "narHash": "sha256-KSKkIby6cH2YfNgPEeSA4mlqqKvlbCne8DXJk9neBJw=",
+        "lastModified": 1797714614,
+        "narHash": "sha256-DdOtEMsPtjeKjaywPPIncMerh2obOda1AKGTJFK92Kc=",
         "owner": "nushell",
         "repo": "nushell",
-        "rev": "c1634abbd0d5100c5669e6042cd40f2242ea5002",
+        "rev": "9d9b5bd62f818f160df11c0e6cea6482fb7459d0",
         "type": "github"
       },
       "original": {
