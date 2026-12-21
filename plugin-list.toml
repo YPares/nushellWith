@@ -395,9 +395,9 @@ broken = true
 
 [mongo]
 name = "nu_plugin_mongo"
-version = "0.1.17"
-checksum = "5ed92a8d4e7a59a7b1b65ac5d57fd8a8e1165f49767002cf41738a3469a5b7e3"
-nu-plugin-dep = "^0.117.0"
+version = "0.1.18"
+checksum = "47accacfd6b47866899d957b8adda56d3e66b9ba901271ca640ee5ac3b8c9fdc"
+nu-plugin-dep = "^0.118.0"
 broken = true
 
 [net]
