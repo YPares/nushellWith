@@ -808,7 +808,7 @@ broken = true
 
 [zstdsep]
 name = "nu_plugin_zstdsep"
-version = "0.9.2"
-checksum = "9b4db947967911b0176a5c1e92cdba5e3cd6278a56f2865dd278567fa16b3828"
-nu-plugin-dep = "^0.117.0"
+version = "0.9.3"
+checksum = "5571eb49d35d914d7dd4cee84478b0e548d9f788b3d2376e1a13412042714137"
+nu-plugin-dep = "^0.118.0"
 broken = true
