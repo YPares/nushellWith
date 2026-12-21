@@ -52,10 +52,10 @@ broken = true
 
 [browse]
 name = "nu_plugin_browse"
-version = "0.11.0"
-checksum = "bfbbaf025f8d33ff15a7b70af95ea48142c931a9a44e61fae2d4d25164f8d249"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.12.0"
+checksum = "141f4217e65dd049414a60acefafd72b5846d9525c1f935d6a1a7dcc65fbfb3b"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [cassandra_query]
 name = "nu_plugin_cassandra_query"
@@ -192,10 +192,10 @@ broken = true
 
 [file_dialog]
 name = "nu_plugin_file_dialog"
-version = "0.27.0"
-checksum = "480345d07cee507fd86b372f128d3643e830ba0d8da4b8c7734bc9ad430a05c6"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.28.0"
+checksum = "f13922c2ccacda144b70bb3bde3fa427b9bbfeccb1bb9086340ad0dd24956afe"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [flashback]
 name = "nu_plugin_flashback"
@@ -395,10 +395,10 @@ broken = true
 
 [mongo]
 name = "nu_plugin_mongo"
-version = "0.1.17"
-checksum = "5ed92a8d4e7a59a7b1b65ac5d57fd8a8e1165f49767002cf41738a3469a5b7e3"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.1.18"
+checksum = "47accacfd6b47866899d957b8adda56d3e66b9ba901271ca640ee5ac3b8c9fdc"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [net]
 name = "nu_plugin_net"
@@ -808,7 +808,7 @@ broken = true
 
 [zstdsep]
 name = "nu_plugin_zstdsep"
-version = "0.9.2"
-checksum = "9b4db947967911b0176a5c1e92cdba5e3cd6278a56f2865dd278567fa16b3828"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.9.3"
+checksum = "5571eb49d35d914d7dd4cee84478b0e548d9f788b3d2376e1a13412042714137"
+nu-plugin-dep = "^0.118.0"
+broken = false
