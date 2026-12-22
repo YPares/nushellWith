@@ -290,9 +290,9 @@ broken = true
 
 [handlebars]
 name = "nu_plugin_handlebars"
-version = "0.4.0"
-checksum = "65788b4b8c0a2c00d8a99ca7740dc6bd9ba91247107276eacec4f0ff0c627771"
-nu-plugin-dep = "^0.117.0"
+version = "0.5.0"
+checksum = "eff2adad63f39ac2daa456946dcea9de5d172a8ea7bb5ef59d52c92efbe2bc5a"
+nu-plugin-dep = "^0.118.0"
 broken = true
 
 [hashes]
