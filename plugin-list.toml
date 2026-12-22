@@ -3,10 +3,10 @@
 
 [audio]
 name = "nu_plugin_audio"
-version = "0.2.14"
-checksum = "fd2d0794e3a01ffaafff66fc29ade6e1bbff0126192ccb85fd7f92d08ec3dbe5"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.2.15"
+checksum = "8a0e1af08351a4a1563fb9f627dfb078efa14b7443fd84143225ad4d16a78c1e"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [audio_hook]
 name = "nu_plugin_audio_hook"
@@ -290,10 +290,10 @@ broken = true
 
 [handlebars]
 name = "nu_plugin_handlebars"
-version = "0.4.0"
-checksum = "65788b4b8c0a2c00d8a99ca7740dc6bd9ba91247107276eacec4f0ff0c627771"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.5.0"
+checksum = "eff2adad63f39ac2daa456946dcea9de5d172a8ea7bb5ef59d52c92efbe2bc5a"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [hashes]
 name = "nu_plugin_hashes"
@@ -612,10 +612,10 @@ broken = true
 
 [skim]
 name = "nu_plugin_skim"
-version = "0.32.0"
-checksum = "db072da55efac215d857e3bbc14ecde3d24447ac7a6a5366e7794159622ee9dd"
-nu-plugin-dep = "^0.117"
-broken = true
+version = "0.33.0"
+checksum = "a9b55886eed6513653f630d57aa4906c2bfba2baf406033dd071194bec791329"
+nu-plugin-dep = "^0.118"
+broken = false
 
 [sled]
 name = "nu_plugin_sled"
