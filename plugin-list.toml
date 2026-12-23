@@ -304,10 +304,10 @@ broken = true
 
 [hcl]
 name = "nu_plugin_hcl"
-version = "0.117.0"
-checksum = "7dde3a031925a2d111ce2b5a023a8fefcd84c8e662a0fee222228692e9904a56"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.118.0"
+checksum = "ba9c4579510722bfe78800268f0f3beb402d850634ac3662534e5d71354da8eb"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [highlight]
 name = "nu_plugin_highlight"
