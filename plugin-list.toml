@@ -500,9 +500,9 @@ broken = true
 
 [prometheus]
 name = "nu_plugin_prometheus"
-version = "0.15.0"
-checksum = "e65a3e70834a731036ec997f946506e40dae1b3c174f5c229d01da736bec02d5"
-nu-plugin-dep = "^0.117"
+version = "0.16.0"
+checksum = "f4e3576d223850565af3c50125383ee390e53d65b22e0f7f4d13670c2f99f42c"
+nu-plugin-dep = "^0.118"
 broken = true
 
 [ps]
