@@ -14,7 +14,7 @@
 
     # Latest Nushell stable version:
     nushell-src = {
-      url = "github:nushell/nushell/0.117.0";
+      url = "github:nushell/nushell/0.118.0";
       flake = false;
     };
 
