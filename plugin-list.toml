@@ -157,10 +157,10 @@ broken = true
 
 [emoji]
 name = "nu_plugin_emoji"
-version = "0.26.0"
-checksum = "1c346da35d925dd350428950b4b892c39fc83bb58ac9714739268b85208ccfcc"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.27.0"
+checksum = "6636d5bd66904e9a6e52381cff87a516cff0f29454b40e5a40bfceacfd0d2200"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [endecode]
 name = "nu_plugin_endecode"
@@ -185,10 +185,10 @@ broken = true
 
 [file]
 name = "nu_plugin_file"
-version = "0.29.0"
-checksum = "6c2130b1bdcbe54800625d2e11a91448cf1d81d485cbf0bfd6d6de51ff7b5c24"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.30.0"
+checksum = "0910bb9eefcdb31acd1aada9a9a67255768bbfb8cdea166d9526336412e9fb29"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [file_dialog]
 name = "nu_plugin_file_dialog"
@@ -283,10 +283,10 @@ broken = false
 
 [gui]
 name = "nu_plugin_gui"
-version = "0.2.0"
-checksum = "ecbbe4350f9fbfc496657edf590cbf232cd86579e5d2569ddc486909702be583"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.5.0"
+checksum = "3cebaa022d90571b35963a264e27a94979d58843f1bea5f6fdef9a0faa57d26f"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [handlebars]
 name = "nu_plugin_handlebars"
@@ -353,17 +353,17 @@ broken = true
 
 [json_path]
 name = "nu_plugin_json_path"
-version = "0.27.0"
-checksum = "ac89d265307eebe1ec8ed1f40b97c71f17dfe7c636fa4f601bb057857a646c43"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.28.0"
+checksum = "df363957e629619aaf482632ef0493689e666bc9224e985c01373aac207d7d3a"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [jwalk]
 name = "nu_plugin_jwalk"
-version = "0.31.0"
-checksum = "c52a5e94254c028cbcbc1477ee15c3290f7313edf4ab94b2695b334112b7e9f8"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.32.0"
+checksum = "3ca009fe3525a93f34b36910dbf391feb8e3939d356ce0be3ddcaa93212704e8"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [ldap]
 name = "nu_plugin_ldap"
@@ -423,10 +423,10 @@ broken = true
 
 [parquet]
 name = "nu_plugin_parquet"
-version = "0.27.0"
-checksum = "3876a292061d060c0b469af108747b7ff21f83b205b914a22e7fc8789f825952"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.28.0"
+checksum = "9940994eeeac3fe6ac57d19e623f7bd3fec2f17595d8f31355c094fa70609536"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [periodic_table]
 name = "nu_plugin_periodic_table"
@@ -535,10 +535,10 @@ broken = false
 
 [query_git]
 name = "nu_plugin_query_git"
-version = "0.27.0"
-checksum = "940e30ee6a7724c02202c5a70c2192bd9fcc6f471b015a5947859f581cca47dc"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.28.0"
+checksum = "fc066c00f6908e8886ac89a5b811dc60815aceec9d51552bbb7ccf97d4bcfb34"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [query_json]
 name = "nu_plugin_query_json"
@@ -549,17 +549,17 @@ broken = true
 
 [regex]
 name = "nu_plugin_regex"
-version = "0.26.0"
-checksum = "3e098e56fe0e303822d24c254f31ef46e16af05b56cd3499d26787600383b050"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.27.0"
+checksum = "ac86095ef1902eda96457a92283a605104bb7c3ddd5542413d2b2b2a5b065487"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [render]
 name = "nu_plugin_render"
-version = "0.1.0"
-checksum = "22a6ba662f6a8f33582dc9dda7211c4926b7b2504ba59cb69c9a9acdc4544538"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.2.0"
+checksum = "286ad0998332b8e922257ace4830386b5e77f956a3f9c79089da2f76b79c9fce"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [roaring]
 name = "nu_plugin_roaring"
@@ -654,10 +654,10 @@ broken = true
 
 [strutils]
 name = "nu_plugin_strutils"
-version = "0.26.0"
-checksum = "e1fd1aa0c6ab50365ccb33f6b73f129be58565742d7433f6a609332101d4190e"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.27.0"
+checksum = "dedbcb842d326d1a0916f7caacb67688596d3f9efbd6b954d7a1c9f49e13b0e4"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [sum]
 name = "nu_plugin_sum"
