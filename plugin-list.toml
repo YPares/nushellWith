@@ -283,9 +283,9 @@ broken = false
 
 [gui]
 name = "nu_plugin_gui"
-version = "0.2.0"
-checksum = "ecbbe4350f9fbfc496657edf590cbf232cd86579e5d2569ddc486909702be583"
-nu-plugin-dep = "^0.117.0"
+version = "0.5.0"
+checksum = "3cebaa022d90571b35963a264e27a94979d58843f1bea5f6fdef9a0faa57d26f"
+nu-plugin-dep = "^0.118.0"
 broken = true
 
 [handlebars]
@@ -556,9 +556,9 @@ broken = false
 
 [render]
 name = "nu_plugin_render"
-version = "0.1.0"
-checksum = "22a6ba662f6a8f33582dc9dda7211c4926b7b2504ba59cb69c9a9acdc4544538"
-nu-plugin-dep = "^0.117.0"
+version = "0.2.0"
+checksum = "286ad0998332b8e922257ace4830386b5e77f956a3f9c79089da2f76b79c9fce"
+nu-plugin-dep = "^0.118.0"
 broken = true
 
 [roaring]
