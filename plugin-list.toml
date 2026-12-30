@@ -738,10 +738,10 @@ broken = true
 
 [ulid]
 name = "nu_plugin_ulid"
-version = "0.26.0"
-checksum = "7bcd7c71ff6bc109394178fd598b007605b4acbf7517348fa0283b6ba68a249f"
-nu-plugin-dep = "^0.117.0"
-broken = true
+version = "0.27.0"
+checksum = "4b54201210ba664471fdf03492fd5608c6b725b0274ba4d4b1b2cd489b666b5b"
+nu-plugin-dep = "^0.118.0"
+broken = false
 
 [units]
 name = "nu_plugin_units"
