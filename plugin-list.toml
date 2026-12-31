@@ -367,9 +367,9 @@ broken = false
 
 [ldap]
 name = "nu_plugin_ldap"
-version = "0.1.1"
-checksum = "12a59f068d260ed53711da9e857060a7c45c662eda75c7668b192d33c61f1e55"
-nu-plugin-dep = "^0.112.2"
+version = "0.1.2"
+checksum = "51b8eab4233ef1b6c26a0a897a0514a0c290d922b8024b9c8f462f94dbfcc917"
+nu-plugin-dep = "^0.118.0"
 broken = true
 
 [logic]
