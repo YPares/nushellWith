@@ -17,11 +17,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798613536,
-        "narHash": "sha256-wgwDaOoK6o5SgQVK8Iha6xCdSewllUOOmAVSelLAOT8=",
-        "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
+        "lastModified": 1798699736,
+        "narHash": "sha256-xpA8ir3sVXqt7lfQzqykfLnkrgjO+feMYSHRzS0PsX0=",
+        "rev": "2996381a2e5e795cb45c4fa0d24255d4684a71f1",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1155442.c844c7349079/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1156100.2996381a2e5e/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -47,11 +47,11 @@
     "nushell-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798687070,
-        "narHash": "sha256-SSQG4VAkv+wJhccqjipdiitLkquWvX7vJ1sE+uA5oHc=",
+        "lastModified": 1798774379,
+        "narHash": "sha256-mdmiAV8mvU/JdxMIkpAa/L5VvlMwdlyY56pmYS0Lfw8=",
         "owner": "nushell",
         "repo": "nushell",
-        "rev": "95959ae3d81eeaa54b761e1140cedce5066b54ac",
+        "rev": "31f6e17c46182b4f006f9661dd834943a14cba20",
         "type": "github"
       },
       "original": {
